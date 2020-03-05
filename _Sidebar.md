@@ -2,7 +2,7 @@
 <Br>
 <ul>
 <li><a href="https://github.com/ADLINK/meta-adlink-rockchip/wiki/01.-Build-Yocto-Images" target="_blank">Build Yocto Images</a></li>
-<li><a href="https://github.com/ADLINK/meta-adlink-rockchip/wiki/02.-how-to-install-Yocto-Image-into-sdcard" target="_blank">How to install Yocto Image into SD Card</a></li>
+<li><a href="https://github.com/ADLINK/meta-adlink-rockchip/wiki/02.-how-to-install-Yocto-Image-into-sdcard" target="_blank">How to flash Image into SD Card</a></li>
 
 </ul>
 
